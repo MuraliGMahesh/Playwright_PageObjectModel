@@ -6,6 +6,6 @@ test('login test', async ({ page }) => {
 
     const Login = new LoginPage(page)
 
-    await Login.gotoURL()
+    await Login.gotoUrl()
     await Login.loginMethod('tomsmith','SuperSecretPassword')
 });
